@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Isso força o Tailwind a ler tudo na pasta pages */
+@source "./pages/**/*.{jsx,js}";
+
+@theme {
+  --color-resi-green-dark: #4d7c6b;
+  --color-resi-green-light: #f1f5f3;
+  --color-resi-bg-start: #e0f1e2;
+  --color-resi-bg-end: #9cb7a5;
+}
